@@ -3,33 +3,179 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>TheOnePlayThrough Uploader</title>
-<link rel="stylesheet" href="style.css">
+<title>TheOnePlayThrough – Full Game Playthroughs in 4K, No Commentary</title>
+<meta name="description" content="Complete video game playthroughs in 4K with no commentary. Every game, every part, start to finish.">
+<meta property="og:title" content="TheOnePlayThrough">
+<meta property="og:description" content="Complete video game playthroughs in 4K with no commentary.">
+<meta property="og:image" content="https://theoneplaythrough.github.io/logo.jpg">
+<link rel="icon" href="logo.jpg">
+<link rel="stylesheet" href="site.css">
 </head>
 <body>
-<header><nav>
-  <a class="brand" href="index.html"><img src="logo.jpg" alt="">TheOnePlayThrough Uploader</a>
-  <a href="terms.html">Terms of Service</a>
-  <a href="privacy.html">Privacy Policy</a>
-</nav></header>
-<main>
-  <h1>TheOnePlayThrough Uploader</h1>
-  <p class="muted">A private desktop tool for the TheOnePlayThrough gaming channel.</p>
-  <p>TheOnePlayThrough makes full, no-commentary playthroughs of video games on
-    <a href="https://www.youtube.com/@theoneplaythrough">YouTube</a> and short clips on
-    <a href="https://www.tiktok.com/@theoneplaythrough">TikTok</a>.</p>
-  <p>TheOnePlayThrough Uploader is a small program that runs on the channel owner's own PC. It posts the channel's own
-    gaming clips to the channel's own TikTok account, so they don't have to be uploaded by hand one by one.</p>
-  <h2>How it works</h2>
-  <ol>
-    <li>The channel owner logs in with TikTok (Login Kit) and approves the app.</li>
-    <li>The tool reads the account's basic info and posting options (creator info).</li>
-    <li>It uploads a video file from the PC with the Content Posting API and posts it with a caption and the chosen privacy setting.</li>
-    <li>It checks the post status until TikTok reports that the video is published.</li>
-  </ol>
-  <h2>Who can use it</h2>
-  <p>The tool is not a public service. It is used only by the owner of the TheOnePlayThrough account, for that account's own content.</p>
+<header class="top">
+  <div class="wrap bar">
+    <div class="bar-left">
+      <button class="menu-btn" id="menu-btn" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+      <a class="brand" href="#"><img src="logo.jpg" alt=""><span>TheOne<b>PlayThrough</b></span></a>
+    </div>
+    <nav class="social" id="social-top"></nav>
+  </div>
+</header>
+
+<div class="drawer-shade" id="drawer-shade" hidden></div>
+<aside class="drawer" id="drawer" aria-hidden="true">
+  <div class="drawer-head">
+    <a class="brand" href="#"><img src="logo.jpg" alt=""><span>TheOne<b>PlayThrough</b></span></a>
+    <button class="close" id="drawer-close" aria-label="Close menu">×</button>
+  </div>
+  <nav class="drawer-nav">
+    <p class="drawer-label">Browse</p>
+    <button data-go="home"><i>🏠</i>Home</button>
+    <button data-go="games"><i>🎮</i>All games</button>
+    <button data-go="playlists:rows"><i>📂</i>Game playlists</button>
+    <button data-go="playlists:srows"><i>📱</i>Shorts playlists</button>
+    <button data-go="popular"><i>🔥</i>Most popular</button>
+    <button data-go="shorts"><i>⚡</i>All Shorts</button>
+    <button data-go="vote" data-vote><i>🗳️</i>Vote next game</button>
+    <p class="drawer-label">Games</p>
+    <div id="drawer-games"></div>
+    <p class="drawer-label">Follow</p>
+    <div class="drawer-social" id="drawer-social"></div>
+    <a class="contact-btn" href="contact.html">✉️ Contact &amp; business</a>
+    <a class="faq-link" href="faq.html">❓ FAQ</a>
+    <a class="bug-link" href="contact.html#bug">🐞 Report a bug</a>
+  </nav>
+  <div class="drawer-foot muted small"><a href="website-terms.html">Terms</a> · <a href="website-privacy.html">Privacy</a></div>
+</aside>
+
+<section class="hero">
+  <div class="hero-bg" id="hero-bg"></div>
+  <div class="wrap hero-inner">
+    <p class="kicker">Full games · Start to finish</p>
+    <h1>Every game.<br><span>Every part.</span> No talking.</h1>
+    <p class="lead">Complete playthroughs in 4K with no commentary — just the game, the story and the gameplay.</p>
+    <div class="stats">
+      <div><strong id="stat-games">–</strong><span>games</span></div>
+      <div><strong id="stat-parts">–</strong><span>episodes</span></div>
+      <div><strong id="stat-hours">–</strong><span>hours</span></div>
+    </div>
+    <div class="cta">
+      <a class="btn primary" href="https://www.youtube.com/@theoneplaythrough?sub_confirmation=1" target="_blank" rel="noopener">Subscribe on YouTube</a>
+      <a class="btn ghost" href="#games">Browse games</a>
+    </div>
+  </div>
+</section>
+
+<main class="wrap" id="games">
+  <div class="toolbar">
+    <div class="tabs" role="tablist">
+      <button role="tab" class="tab active" data-tab="games" aria-selected="true">All games</button>
+      <button role="tab" class="tab" data-tab="playlists" aria-selected="false">Playlists</button>
+      <button role="tab" class="tab" data-tab="popular" aria-selected="false">Most popular</button>
+      <button role="tab" class="tab" data-tab="shorts" aria-selected="false">Shorts</button>
+      <button role="tab" class="tab tab-vote" data-tab="vote" aria-selected="false" data-vote>🗳️ Vote next game</button>
+    </div>
+    <input type="search" id="search" placeholder="Search a game…" aria-label="Search a game">
+  </div>
+  <section class="panel" id="panel-games">
+    <div class="grid" id="grid"></div>
+    <p class="empty" id="empty" hidden>No game found.</p>
+  </section>
+  <section class="panel" id="panel-playlists" hidden>
+    <div class="subnav">
+      <button class="subtab active" data-sub="rows">🎮 Game playlists</button>
+      <button class="subtab" data-sub="srows">📱 Shorts playlists</button>
+    </div>
+    <div id="rows"></div>
+    <div id="srows" hidden></div>
+  </section>
+  <section class="panel" id="panel-popular" hidden>
+    <ol class="popular" id="popular"></ol>
+  </section>
+  <section class="panel" id="panel-shorts" hidden>
+    <div class="shorts" id="shorts"></div>
+    <p class="more"><a class="btn ghost" href="https://www.youtube.com/@theoneplaythrough/shorts" target="_blank" rel="noopener">All Shorts on YouTube</a></p>
+  </section>
+  <section class="panel" id="panel-vote" hidden>
+    <div class="vote">
+      <div class="vote-intro">
+        <p class="kicker">Community poll</p>
+        <h2>What should I play next?</h2>
+        <p class="muted">Vote for the next full playthrough. Results update live — the game with the most votes is next.</p>
+        <p class="muted small">Missing a game? <a href="contact.html">Send a game request</a>.</p>
+      </div>
+      <div class="poll" id="poll">
+        <h3 id="poll-q"></h3>
+        <div class="poll-opts" id="poll-opts"></div>
+        <p class="poll-foot"><span id="poll-total"></span><span id="poll-note"></span></p>
+      </div>
+    </div>
+  </section>
 </main>
-<footer>© 2026 TheOnePlayThrough · <a href="terms.html">Terms</a> · <a href="privacy.html">Privacy</a></footer>
+
+<dialog id="game-dialog">
+  <div class="dlg">
+    <button class="close" id="dlg-close" aria-label="Close">×</button>
+    <div class="dlg-head">
+      <img id="dlg-thumb" alt="">
+      <div>
+        <h3 id="dlg-title"></h3>
+        <p id="dlg-meta" class="muted"></p>
+        <button id="dlg-play" class="btn primary small">▶ Play from Part 1</button>
+      </div>
+    </div>
+    <ol class="parts" id="dlg-parts"></ol>
+  </div>
+</dialog>
+
+<dialog id="player-dialog">
+  <div class="player">
+    <button class="close" id="pl-close" aria-label="Close">×</button>
+    <div class="pl-main">
+      <div class="pl-video"><div id="yt"></div></div>
+      <div class="pl-info">
+        <div>
+          <p class="kicker" id="pl-game"></p>
+          <h3 id="pl-title"></h3>
+        </div>
+        <div class="pl-actions">
+          <button class="btn ghost small" id="pl-prev">‹ Prev</button>
+          <button class="btn ghost small" id="pl-next">Next ›</button>
+          <a class="btn primary small" href="https://www.youtube.com/@theoneplaythrough?sub_confirmation=1" target="_blank" rel="noopener">Subscribe</a>
+        </div>
+      </div>
+      <label class="autoplay"><input type="checkbox" id="pl-auto" checked> Autoplay next part</label>
+      <div class="pl-social" id="pl-social"></div>
+      <div class="pl-desc" id="pl-desc">
+        <div class="pl-desc-text" id="pl-desc-text"></div>
+        <button class="pl-more" id="pl-more">Show more</button>
+      </div>
+    </div>
+    <aside class="pl-side">
+      <div class="pl-side-head"><strong>Up next</strong><span class="muted" id="pl-count"></span></div>
+      <ol class="pl-list" id="pl-list"></ol>
+    </aside>
+  </div>
+</dialog>
+
+<footer class="foot">
+  <div class="wrap foot-inner">
+    <div>
+      <a class="brand" href="#"><img src="logo.jpg" alt=""><span>TheOne<b>PlayThrough</b></span></a>
+      <p class="muted">Full game playthroughs · 4K · No commentary</p>
+    </div>
+    <div class="foot-mid">
+      <nav class="social" id="social-foot"></nav>
+      <a class="contact-btn" href="contact.html">✉️ Contact &amp; business</a>
+    </div>
+    <p class="muted small">© 2026 TheOnePlayThrough · <a href="faq.html">FAQ</a> · <a href="website-terms.html">Terms</a> · <a href="website-privacy.html">Privacy</a> · <a href="uploader.html">Uploader app</a><br>
+      Game names and footage belong to their respective owners.</p>
+  </div>
+</footer>
+
+<script src="data/games.js"></script>
+<script src="data/details.js"></script>
+<script src="data/poll.js"></script>
+<script src="app.js"></script>
 </body>
 </html>

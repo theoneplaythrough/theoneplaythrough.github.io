@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact – TheOnePlayThrough</title>
+<meta name="description" content="Business, sponsorships and collaborations with TheOnePlayThrough.">
+<link rel="icon" href="logo.jpg">
+<link rel="stylesheet" href="site.css">
+</head>
+<body class="contact-page">
+<header class="top">
+  <div class="wrap bar">
+    <a class="brand" href="index.html"><img src="logo.jpg" alt=""><span>TheOne<b>PlayThrough</b></span></a>
+    <a class="btn ghost small back" href="index.html">‹ Back to the games</a>
+  </div>
+</header>
+
+<main class="wrap contact-wrap">
+  <section class="contact-intro">
+    <p class="kicker">Business, collabs &amp; questions</p>
+    <h1>Get in touch</h1>
+    <p class="lead">Got a question about a playthrough, a game you'd like to see, or a business idea? Send a message and I'll get back to you by email.</p>
+    <ul class="contact-points">
+      <li><span>🎮</span>Full game playthroughs in 4K, no commentary</li>
+      <li><span>📺</span>On YouTube, TikTok, Instagram &amp; X</li>
+      <li><span>⏱️</span>Usually a reply within a few days</li>
+    </ul>
+  </section>
+
+  <section class="contact-card">
+    <div id="sent" class="sent" hidden>
+      <div class="sent-icon">✓</div>
+      <h2>Message sent!</h2>
+      <p class="muted">Thanks for reaching out — I'll reply to your email as soon as I can.</p>
+      <a class="btn primary" href="index.html">Back to the games</a>
+    </div>
+
+    <!-- Messages are forwarded to the contact inbox by FormSubmit (formsubmit.co). -->
+    <form id="contact-form" action="https://formsubmit.co/theoneplaythrough.contact@gmail.com" method="POST">
+      <input type="hidden" name="_subject" value="New message via theoneplaythrough.github.io">
+      <input type="hidden" name="_template" value="table">
+      <input type="hidden" name="_next" value="https://theoneplaythrough.github.io/contact.html?sent=1">
+      <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+      <div class="field-row">
+        <label>Name<input type="text" name="name" required maxlength="80" placeholder="Your name"></label>
+        <label>Email<input type="email" name="email" required maxlength="120" placeholder="you@example.com"></label>
+      </div>
+      <label>Topic
+        <select name="topic" required>
+          <option value="Question" selected>Question</option>
+          <option value="Game request">Game request</option>
+          <option value="Sponsorship">Sponsorship</option>
+          <option value="Collaboration">Collaboration</option>
+          <option value="Press / media">Press / media</option>
+          <option value="Other">Other</option>
+        </select>
+      </label>
+      <label>Message<textarea name="message" required rows="7" maxlength="4000" placeholder="Tell me what you have in mind…"></textarea></label>
+      <button class="btn primary send-btn" type="submit">Send message</button>
+      <p class="muted small form-note">Your message is forwarded by email via FormSubmit. Your name and email are only used to reply to you and are never shared — see the <a href="website-privacy.html">privacy policy</a>.</p>
+    </form>
+  </section>
+
+  <section class="contact-more">
+    <p class="kicker">Media kit</p>
+    <h2>The channel at a glance</h2>
+    <div class="mk-stats">
+      <div><strong id="mk-games">–</strong><span>full games</span></div>
+      <div><strong id="mk-eps">–</strong><span>episodes</span></div>
+      <div><strong id="mk-hours">–</strong><span>hours of gameplay</span></div>
+      <div><strong id="mk-shorts">–</strong><span>Shorts</span></div>
+      <div><strong>4K</strong><span>no commentary</span></div>
+    </div>
+
+    <h2 class="mk-h2">Ways to work together</h2>
+    <div class="mk-offers">
+      <div class="mk-offer"><span class="mk-ic">🎮</span><h3>Full playthrough</h3><p>A complete start-to-finish playthrough of your game in 4K, split into parts with a playlist, thumbnails and end screens.</p></div>
+      <div class="mk-offer"><span class="mk-ic">⚡</span><h3>Shorts &amp; clips</h3><p>Vertical highlight clips of the best moments, posted as YouTube Shorts and on TikTok, Instagram and X.</p></div>
+      <div class="mk-offer"><span class="mk-ic">🗝️</span><h3>Review &amp; early access keys</h3><p>Send a key ahead of launch and the playthrough can go live around release day.</p></div>
+      <div class="mk-offer"><span class="mk-ic">🤝</span><h3>Something else</h3><p>Sponsorships, cross-promotion or a custom idea — tell me what you have in mind.</p></div>
+    </div>
+
+    <div class="faq-cta"><span>❓</span><div><strong>Got a question about me or the videos?</strong><p class="muted">Check the FAQ first — maybe the answer is already there.</p></div><a class="btn ghost small" href="faq.html">Read the FAQ ›</a></div>
+
+    <div class="cm-follow">
+      <span class="muted">Find the channel on</span>
+      <a href="https://www.youtube.com/@theoneplaythrough" target="_blank" rel="noopener">YouTube</a>
+      <a href="https://x.com/OnePlayThrough" target="_blank" rel="noopener">X</a>
+      <a href="https://www.instagram.com/theoneplaythrough" target="_blank" rel="noopener">Instagram</a>
+      <a href="https://www.tiktok.com/@theoneplaythrough" target="_blank" rel="noopener">TikTok</a>
+    </div>
+
+    <div class="bug" id="bug">
+      <div class="bug-intro">
+        <span class="bug-ic">🐞</span>
+        <div>
+          <h2>Found a bug on the website?</h2>
+          <p class="muted">Something not loading, a video that won't play or a button that doesn't work? Let me know and I'll fix it.</p>
+        </div>
+      </div>
+      <div id="bug-sent" class="bug-sent" hidden>✓ Thanks! Your bug report was sent.</div>
+      <form id="bug-form" action="https://formsubmit.co/theoneplaythrough.contact@gmail.com" method="POST">
+        <input type="hidden" name="_subject" value="🐞 Bug report – theoneplaythrough.github.io">
+        <input type="hidden" name="_template" value="table">
+        <input type="hidden" name="_next" value="https://theoneplaythrough.github.io/contact.html?bug=1#bug">
+        <input type="hidden" name="browser" id="bug-browser">
+        <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <div class="field-row">
+          <label>Where did it happen?
+            <select name="where" required>
+              <option value="Games / home page">Games / home page</option>
+              <option value="Video player">Video player</option>
+              <option value="Playlists">Playlists</option>
+              <option value="Shorts">Shorts</option>
+              <option value="Vote / poll">Vote / poll</option>
+              <option value="Contact page">Contact page</option>
+              <option value="Other">Other</option>
+            </select>
+          </label>
+          <label><span>Your email <span class="opt">(optional)</span></span><input type="email" name="email" maxlength="120" placeholder="Only if you want a reply"></label>
+        </div>
+        <label>What went wrong?<textarea name="bug" required rows="4" maxlength="2000" placeholder="What did you do, and what happened?"></textarea></label>
+        <div class="bug-foot">
+          <button class="btn ghost bug-btn" type="submit">🐞 Send bug report</button>
+          <span class="muted small">Your browser and device type are added automatically to help find the problem.</span>
+        </div>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-inner">
+    <a class="brand" href="index.html"><img src="logo.jpg" alt=""><span>TheOne<b>PlayThrough</b></span></a>
+    <p class="muted small">© 2026 TheOnePlayThrough · <a href="faq.html">FAQ</a> · <a href="website-terms.html">Terms</a> · <a href="website-privacy.html">Privacy</a></p>
+  </div>
+</footer>
+
+<script src="data/games.js"></script>
+<script>
+  (function () {
+    const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+    const G = window.GAMES || [];
+    const secs = G.reduce((a, g) => a + g.videos.reduce((b, v) => b + (v.duration || 0), 0), 0);
+    document.getElementById("mk-games").textContent = G.length;
+    document.getElementById("mk-eps").textContent = G.reduce((a, g) => a + g.videos.length, 0);
+    document.getElementById("mk-hours").textContent = Math.round(secs / 3600) + "+";
+    document.getElementById("mk-shorts").textContent = (window.SHORTS || []).length;
+  })();
+  if (new URLSearchParams(location.search).has("sent")) {
+    document.getElementById("contact-form").hidden = true;
+    document.getElementById("sent").hidden = false;
+  }
+  document.getElementById("contact-form").addEventListener("submit", function () {
+    const b = this.querySelector(".send-btn"); b.textContent = "Sending…"; b.disabled = true;
+  });
+  document.getElementById("bug-browser").value = navigator.userAgent + " · screen " + screen.width + "x" + screen.height;
+  if (new URLSearchParams(location.search).has("bug")) {
+    document.getElementById("bug-form").hidden = true;
+    document.getElementById("bug-sent").hidden = false;
+  }
+  document.getElementById("bug-form").addEventListener("submit", function () {
+    const b = this.querySelector(".bug-btn"); b.textContent = "Sending…"; b.disabled = true;
+  });
+  // Reset the buttons if the page comes back from history or the send takes too long.
+  function resetButtons() {
+    const s = document.querySelector(".send-btn"), b = document.querySelector(".bug-btn");
+    s.textContent = "Send message"; s.disabled = false;
+    b.textContent = "🐞 Send bug report"; b.disabled = false;
+  }
+  window.addEventListener("pageshow", resetButtons);
+  document.querySelectorAll("#contact-form, #bug-form").forEach((f) => f.addEventListener("submit", () => setTimeout(resetButtons, 15000)));
+</script>
+</body>
+</html>

@@ -1,0 +1,25 @@
+rules_version = '2';
+// Firestore rules for the "Vote next game" poll on the website.
+// Paste this in Firebase console → Firestore Database → Rules → Publish.
+// Anyone may read the counts; a write may only add exactly +1 to one option key (o0..o9).
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /polls/{pollId} {
+      allow read: if true;
+
+      allow create: if request.resource.data.keys().size() == 1
+        && request.resource.data.keys()[0].matches('o[0-9]')
+        && request.resource.data[request.resource.data.keys()[0]] == 1;
+
+      allow update: if request.resource.data.diff(resource.data).affectedKeys().size() == 1
+        && request.resource.data.diff(resource.data).affectedKeys().toList()[0].matches('o[0-9]')
+        && request.resource.data[request.resource.data.diff(resource.data).affectedKeys().toList()[0]]
+           == resource.data.get(request.resource.data.diff(resource.data).affectedKeys().toList()[0], 0) + 1;
+
+      allow delete: if false;
+    }
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}
