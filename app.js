@@ -442,6 +442,26 @@
     $("search").value = ""; $("search").dispatchEvent(new Event("input"));
   }));
 
+  // open a tab from the URL (?tab=vote), used by the app shortcuts
+  const startTab = new URLSearchParams(location.search).get("tab");
+  if (startTab) { const t = document.querySelector(`.tab[data-tab="${CSS.escape(startTab)}"]`); if (t && !t.hidden) { t.click(); requestAnimationFrame(() => $("games").scrollIntoView()); } }
+
+  // ---------- install as app ----------
+  const standalone = matchMedia("(display-mode: standalone)").matches || navigator.standalone;
+  const isIOS = /iphone|ipad|ipod/i.test(navigator.userAgent) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+  let installEvt = null;
+  if (!standalone) {
+    window.addEventListener("beforeinstallprompt", (e) => { e.preventDefault(); installEvt = e; $("install-btn").hidden = false; });
+    if (isIOS) $("install-btn").hidden = false;
+  }
+  window.addEventListener("appinstalled", () => { $("install-btn").hidden = true; installEvt = null; });
+  $("install-btn").addEventListener("click", async () => {
+    if (installEvt) { installEvt.prompt(); await installEvt.userChoice; installEvt = null; $("install-btn").hidden = true; }
+    else if (isIOS) { setDrawer(false); $("ios-dialog").showModal(); }
+  });
+  $("ios-close").addEventListener("click", () => $("ios-dialog").close());
+  $("ios-dialog").addEventListener("click", (e) => { if (e.target === $("ios-dialog")) $("ios-dialog").close(); });
+
   // search
   $("search").addEventListener("input", (e) => {
     if (current === "shorts") {

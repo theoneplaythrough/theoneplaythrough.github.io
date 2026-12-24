@@ -14,6 +14,13 @@
 <meta property="og:site_name" content="TheOnePlayThrough">
 <meta name="twitter:card" content="summary">
 <meta name="twitter:site" content="@OnePlayThrough">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#0b0b0e">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="OnePlayThrough">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
 <link rel="icon" href="logo.jpg">
 <script type="application/ld+json">
 {
@@ -74,6 +81,7 @@
     <p class="drawer-label">Follow</p>
     <div class="drawer-social" id="drawer-social"></div>
     <a class="contact-btn" href="contact.html">✉️ Contact &amp; business</a>
+    <button class="install-btn" id="install-btn" hidden>📲 Install the app</button>
     <a class="faq-link" href="faq.html">❓ FAQ</a>
     <a class="bug-link" href="contact.html#bug">🐞 Report a bug</a>
   </nav>
@@ -190,6 +198,19 @@
   </div>
 </dialog>
 
+<dialog id="ios-dialog">
+  <div class="ct">
+    <button class="close" id="ios-close" aria-label="Close">×</button>
+    <p class="kicker">Install the app</p>
+    <h3>Add TheOnePlayThrough to your home screen</h3>
+    <ol class="ios-steps">
+      <li>Tap the <b>Share</b> button <span class="ios-ic">⬆️</span> at the bottom of Safari.</li>
+      <li>Scroll down and tap <b>Add to Home Screen</b> <span class="ios-ic">➕</span>.</li>
+      <li>Tap <b>Add</b> — the app icon appears on your home screen.</li>
+    </ol>
+  </div>
+</dialog>
+
 <footer class="foot">
   <div class="wrap foot-inner">
     <div>
@@ -209,5 +230,6 @@
 <script src="data/details.js"></script>
 <script src="data/poll.js"></script>
 <script src="app.js"></script>
+<script>if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js");</script>
 </body>
 </html>
