@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Get the app – TheOnePlayThrough</title>
+<meta name="description" content="Install the free TheOnePlayThrough app on your Android phone, iPhone, iPad or computer. No app store needed.">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#0b0b0e">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="OnePlayThrough">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="icon" href="logo.jpg">
+<link rel="stylesheet" href="site.css">
+</head>
+<body class="contact-page">
+<header class="top">
+  <div class="wrap bar">
+    <a class="brand" href="index.html"><img src="logo.jpg" alt=""><span>TheOne<b>PlayThrough</b></span></a>
+    <a class="btn ghost small back" href="index.html">‹ Back to the games</a>
+  </div>
+</header>
+
+<main class="wrap faq-page app-page">
+  <div class="app-hero">
+    <img class="app-icon" src="icons/icon-192.png" alt="TheOnePlayThrough app icon" width="112" height="112">
+    <div>
+      <p class="kicker">Free · No app store · No account</p>
+      <h1>Get the app</h1>
+      <p class="lead">Put TheOnePlayThrough on your home screen and open every playthrough in one tap — full screen, just like a normal app.</p>
+      <button class="btn primary" id="app-install" hidden>📲 Install the app</button>
+      <p class="app-done" id="app-done" hidden>✅ You're already using the app. Enjoy!</p>
+    </div>
+  </div>
+
+  <ul class="app-perks">
+    <li><span>📱</span><b>On your home screen</b><small>Own icon, opens full screen</small></li>
+    <li><span>🔄</span><b>Always up to date</b><small>New games appear by themselves</small></li>
+    <li><span>⏯️</span><b>Remembers your progress</b><small>Continue where you stopped</small></li>
+    <li><span>🪶</span><b>Tiny &amp; free</b><small>No downloads from a store</small></li>
+  </ul>
+
+  <h2 class="mk-h2">How to install</h2>
+  <div class="app-guides">
+    <section class="app-guide" data-os="android">
+      <h3>🤖 Android</h3>
+      <ol>
+        <li>Open <b>theoneplaythrough.github.io</b> in <b>Chrome</b>.</li>
+        <li>Tap the <b>Install the app</b> button on this page — or tap the menu <b>⋮</b> at the top right.</li>
+        <li>Choose <b>Install app</b> (or <b>Add to Home screen</b>).</li>
+        <li>Tap <b>Install</b>. The icon appears on your home screen.</li>
+      </ol>
+    </section>
+    <section class="app-guide" data-os="ios">
+      <h3>🍎 iPhone &amp; iPad</h3>
+      <ol>
+        <li>Open <b>theoneplaythrough.github.io</b> in <b>Safari</b>.</li>
+        <li>Tap the <b>Share</b> button <span class="ios-ic">⬆️</span> (bottom of the screen on iPhone, top on iPad).</li>
+        <li>Scroll down and tap <b>Add to Home Screen</b> <span class="ios-ic">➕</span>.</li>
+        <li>Tap <b>Add</b>. The icon appears on your home screen.</li>
+      </ol>
+    </section>
+    <section class="app-guide" data-os="desktop">
+      <h3>💻 Computer</h3>
+      <ol>
+        <li>Open the website in <b>Chrome</b> or <b>Edge</b>.</li>
+        <li>Click the <b>Install the app</b> button on this page — or the install icon <b>⊕</b> at the right of the address bar.</li>
+        <li>Click <b>Install</b>. The app opens in its own window and gets a shortcut on your desktop or Start menu.</li>
+      </ol>
+    </section>
+  </div>
+
+  <h2 class="mk-h2">Questions</h2>
+  <div class="faq">
+    <details><summary>Is the app free?</summary><p>Yes, completely free, without ads and without an account.</p></details>
+    <details><summary>Why isn't it in the App Store or Google Play?</summary><p>It's a web app: it installs straight from the website, so there's nothing to download from a store and it's always the newest version.</p></details>
+    <details><summary>I don't see "Install app" or "Add to Home Screen"</summary><p>On iPhone it only works in <b>Safari</b>, not in other browsers or inside apps like Instagram or TikTok. On Android use <b>Chrome</b>. If the app is already installed, the option is hidden.</p></details>
+    <details><summary>How do I remove it?</summary><p>Just like any other app: press and hold the icon and choose <b>Remove</b> or <b>Uninstall</b>.</p></details>
+  </div>
+
+  <div class="faq-cta"><span>🐞</span><div><strong>Something not working?</strong><p class="muted">Tell me which phone and browser you use.</p></div><a class="btn primary small" href="contact.html#bug">Report a bug ›</a></div>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-inner">
+    <a class="brand" href="index.html"><img src="logo.jpg" alt=""><span>TheOne<b>PlayThrough</b></span></a>
+    <p class="muted small">© 2026 TheOnePlayThrough · <a href="faq.html">FAQ</a> · <a href="app.html">Get the app</a> · <a href="contact.html">Contact</a> · <a href="website-terms.html">Terms</a> · <a href="website-privacy.html">Privacy</a></p>
+  </div>
+</footer>
+<script>
+(function () {
+  const ua = navigator.userAgent;
+  const ios = /iphone|ipad|ipod/i.test(ua) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+  const os = ios ? "ios" : /android/i.test(ua) ? "android" : "desktop";
+  const mine = document.querySelector(`.app-guide[data-os="${os}"]`);
+  mine.classList.add("mine");
+  mine.querySelector("h3").insertAdjacentHTML("beforeend", ' <span class="app-you">Your device</span>');
+  mine.parentNode.prepend(mine);
+
+  const btn = document.getElementById("app-install");
+  if (matchMedia("(display-mode: standalone)").matches || navigator.standalone) {
+    document.getElementById("app-done").hidden = false;
+    return;
+  }
+  let evt = null;
+  addEventListener("beforeinstallprompt", (e) => { e.preventDefault(); evt = e; btn.hidden = false; });
+  addEventListener("appinstalled", () => { btn.hidden = true; document.getElementById("app-done").hidden = false; });
+  if (ios) { btn.hidden = false; btn.textContent = "📲 Show me how"; }
+  btn.addEventListener("click", async () => {
+    if (evt) { evt.prompt(); await evt.userChoice; evt = null; btn.hidden = true; }
+    else mine.scrollIntoView({ behavior: "smooth", block: "center" });
+  });
+})();
+if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js");
+</script>
+</body>
+</html>
