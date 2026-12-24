@@ -1,7 +1,7 @@
 // Service worker for the TheOnePlayThrough web app.
-// Pages and data: network first (always fresh), cached copy when offline.
-// CSS/JS/icons: cached, refreshed in the background. YouTube and other sites are never cached.
-const CACHE = "top-v3";
+// Pages, data, CSS and JS: network first (always fresh), cached copy when offline.
+// Icons/images: cached, refreshed in the background. YouTube and other sites are never cached.
+const CACHE = "top-v4";
 const CORE = ["./", "index.html", "site.css", "app.js", "data/games.js", "data/details.js", "data/poll.js",
   "contact.html", "faq.html", "app.html", "logo.jpg", "icons/icon-192.png", "offline.html"];
 
@@ -19,7 +19,7 @@ self.addEventListener("fetch", (e) => {
   const url = new URL(req.url);
   if (req.method !== "GET" || url.origin !== location.origin) return;
 
-  const fresh = req.mode === "navigate" || url.pathname.endsWith(".html") || url.pathname.includes("/data/");
+  const fresh = req.mode === "navigate" || /\.(html|js|css)$/.test(url.pathname) || url.pathname.includes("/data/");
   if (fresh) {
     e.respondWith(
       fetch(req).then((res) => { const copy = res.clone(); caches.open(CACHE).then((c) => c.put(req, copy)); return res; })

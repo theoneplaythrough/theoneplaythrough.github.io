@@ -363,7 +363,7 @@
   } else {
     const live = !!FIREBASE.projectId;
     const keyQ = FIREBASE.apiKey ? `?key=${FIREBASE.apiKey}` : "";
-    const VKEY = "top-vote-v1";
+    const VKEY = "top-vote-v2"; // v1 held demo-mode votes that never reached the database
     const myVotes = () => { try { return JSON.parse(localStorage.getItem(VKEY)) || {}; } catch (e) { return {}; } };
     const docPath = `projects/${FIREBASE.projectId}/databases/(default)/documents/polls/${encodeURIComponent(POLL.id)}`;
     const api = "https://firestore.googleapis.com/v1/";
