@@ -1,4 +1,4 @@
-﻿(function () {
+(function () {
   const games = window.GAMES || [];
   const SOCIAL = [
     { name: "YouTube", url: "https://www.youtube.com/@theoneplaythrough",
@@ -353,15 +353,16 @@
 
   // ---------- vote poll ----------
   // Votes are stored in a Firebase Firestore database (REST API, no SDK).
-  // Fill in projectId + apiKey from the Firebase console (Project settings → Your apps → Web app).
-  // The web apiKey is a public identifier, not a secret; the database rules only allow "+1 on one option".
-  // While empty, the poll runs in demo mode: votes are only counted in this browser.
-  const FIREBASE = { projectId: "", apiKey: "" };
+  // Live vote counts in Firestore (project theoneplaythrough-poll). No API key is needed: the database
+  // rules (tools/firestore.rules) allow public reads and only "+1 on one option" writes.
+  // With an empty projectId the poll runs in demo mode: votes are only counted in this browser.
+  const FIREBASE = { projectId: "theoneplaythrough-poll", apiKey: "" };
   const POLL = window.POLL;
   if (!POLL || !POLL.options || !POLL.options.length) {
     document.querySelectorAll("[data-vote]").forEach((el) => { el.hidden = true; });
   } else {
-    const live = !!(FIREBASE.projectId && FIREBASE.apiKey);
+    const live = !!FIREBASE.projectId;
+    const keyQ = FIREBASE.apiKey ? `?key=${FIREBASE.apiKey}` : "";
     const VKEY = "top-vote-v1";
     const myVotes = () => { try { return JSON.parse(localStorage.getItem(VKEY)) || {}; } catch (e) { return {}; } };
     const docPath = `projects/${FIREBASE.projectId}/databases/(default)/documents/polls/${encodeURIComponent(POLL.id)}`;
@@ -405,7 +406,7 @@
     async function load() {
       if (!live) { counts = POLL.options.map((_, i) => (myVotes()[POLL.id] === i ? 1 : 0)); render(); return; }
       try {
-        const r = await fetch(`${api}${docPath}?key=${FIREBASE.apiKey}`);
+        const r = await fetch(`${api}${docPath}${keyQ}`);
         const j = r.ok ? await r.json() : { fields: {} };
         counts = POLL.options.map((_, i) => +((j.fields || {})["o" + i] || {}).integerValue || 0);
       } catch (e) { /* keep last counts */ }
@@ -418,7 +419,7 @@
       counts[i]++; render();
       if (!live) return;
       try {
-        await fetch(`${api}projects/${FIREBASE.projectId}/databases/(default)/documents:commit?key=${FIREBASE.apiKey}`, {
+        await fetch(`${api}projects/${FIREBASE.projectId}/databases/(default)/documents:commit${keyQ}`, {
           method: "POST", headers: { "Content-Type": "application/json" },
           body: JSON.stringify({ writes: [{ transform: { document: docPath, fieldTransforms: [{ fieldPath: "o" + i, increment: { integerValue: "1" } }] } }] }),
         });
