@@ -1449,6 +1449,13 @@ window.GAMES = [
     "views": 13
    },
    {
+    "id": "-nJBzR68R4A",
+    "title": "Gears of War: E-Day – Part 13 | Full Game Playthrough | 4K 60FPS No Commentary",
+    "label": "Part 13",
+    "duration": 2295,
+    "views": 6
+   },
+   {
     "id": "IQ_rDuMfPi8",
     "title": "Gears of War: E-Day – Part 14 | Full Game Playthrough | 4K 60FPS No Commentary",
     "label": "Part 14",
