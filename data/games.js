@@ -1650,17 +1650,17 @@ window.GAMES = [
     "views": 2
    },
    {
-    "id": "p8hy48MUEwM",
-    "title": "Dying Light: The Beast – Part 9 | Full Game Playthrough | 4K 60FPS No Commentary",
-    "label": "Part 9",
-    "duration": 2756,
-    "views": 3
-   },
-   {
     "id": "REOFTDRHL60",
     "title": "Dying Light: The Beast – Part 8 | Full Game Playthrough | 4K 60FPS No Commentary",
     "label": "Part 8",
     "duration": 3602,
+    "views": 3
+   },
+   {
+    "id": "p8hy48MUEwM",
+    "title": "Dying Light: The Beast – Part 9 | Full Game Playthrough | 4K 60FPS No Commentary",
+    "label": "Part 9",
+    "duration": 2756,
     "views": 3
    },
    {
