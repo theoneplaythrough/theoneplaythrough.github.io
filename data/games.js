@@ -9,7 +9,7 @@ window.GAMES = [
     "title": "Red Dead Redemption: Undead Nightmare – Part 1 | Full Game Playthrough | 4K 60FPS No Commentary",
     "label": "Part 1",
     "duration": 2584,
-    "views": 6
+    "views": 8
    },
    {
     "id": "iHb7zMYgQ_M",
@@ -30,7 +30,7 @@ window.GAMES = [
     "title": "Red Dead Redemption: Undead Nightmare – Part 4 | Full Game Playthrough | 4K 60FPS No Commentary",
     "label": "Part 4",
     "duration": 2844,
-    "views": 11
+    "views": 12
    },
    {
     "id": "o0xLEOu0JpA",
@@ -50,14 +50,14 @@ window.GAMES = [
     "title": "Cronos: The New Dawn Lazarus DLC – Part 1 | Full DLC Playthrough | 4K 60FPS No Commentary",
     "label": "Part 1",
     "duration": 2487,
-    "views": 9
+    "views": 10
    },
    {
     "id": "3BMfS1hkuto",
     "title": "Cronos: The New Dawn Lazarus DLC – Part 2 | Full DLC Playthrough | 4K 60FPS No Commentary",
     "label": "Part 2",
     "duration": 2049,
-    "views": 18
+    "views": 20
    },
    {
     "id": "AYjDqji55uw",
@@ -578,6 +578,117 @@ window.GAMES = [
   ]
  },
  {
+  "name": "Ghost of Tsushima",
+  "playlist": "PLZ9i5aaZgyJk",
+  "videos": [
+   {
+    "id": "LNpKj53891I",
+    "title": "Ghost of Tsushima – Part 1 | Full Game Playthrough | 4K 60FPS No Commentary",
+    "label": "Part 1",
+    "duration": 2449,
+    "views": 5
+   },
+   {
+    "id": "rjvkONIg32g",
+    "title": "Ghost of Tsushima – Part 2 | Full Game Playthrough | 4K 60FPS No Commentary",
+    "label": "Part 2",
+    "duration": 2715,
+    "views": 3
+   },
+   {
+    "id": "KDiV4V7dVps",
+    "title": "Ghost of Tsushima – Part 3 | Full Game Playthrough | 4K 60FPS No Commentary",
+    "label": "Part 3",
+    "duration": 2392,
+    "views": 4
+   },
+   {
+    "id": "kL81vOL8Q1A",
+    "title": "Ghost of Tsushima – Part 4 | Full Game Playthrough | 4K 60FPS No Commentary",
+    "label": "Part 4",
+    "duration": 2401,
+    "views": 1
+   },
+   {
+    "id": "ur5-eXB-2aE",
+    "title": "Ghost of Tsushima – Part 5 | Full Game Playthrough | 4K 60FPS No Commentary",
+    "label": "Part 5",
+    "duration": 2319,
+    "views": 2
+   },
+   {
+    "id": "0LXOh3zWX18",
+    "title": "Ghost of Tsushima – Part 6 | Full Game Playthrough | 4K 60FPS No Commentary",
+    "label": "Part 6",
+    "duration": 2383,
+    "views": 2
+   },
+   {
+    "id": "v69pwFkI_lM",
+    "title": "Ghost of Tsushima – Part 7 | Full Game Playthrough | 4K 60FPS No Commentary",
+    "label": "Part 7",
+    "duration": 2169,
+    "views": 5
+   },
+   {
+    "id": "8ODHLQMglbo",
+    "title": "Ghost of Tsushima – Part 8 | Full Game Playthrough | 4K 60FPS No Commentary",
+    "label": "Part 8",
+    "duration": 2087,
+    "views": 3
+   },
+   {
+    "id": "vKJ5n7UnFsk",
+    "title": "Ghost of Tsushima – Part 9 | Full Game Playthrough | 4K 60FPS No Commentary",
+    "label": "Part 9",
+    "duration": 2267,
+    "views": 0
+   },
+   {
+    "id": "Z7-ThAkkWSk",
+    "title": "Ghost of Tsushima – Part 10 | Full Game Playthrough | 4K 60FPS No Commentary",
+    "label": "Part 10",
+    "duration": 2942,
+    "views": 2
+   },
+   {
+    "id": "FE7hjO0NBK0",
+    "title": "Ghost of Tsushima – Part 11 | Full Game Playthrough | 4K 60FPS No Commentary",
+    "label": "Part 11",
+    "duration": 1892,
+    "views": 1
+   },
+   {
+    "id": "xtkVkjBRVYE",
+    "title": "Ghost of Tsushima – Part 12 | Full Game Playthrough | 4K 60FPS No Commentary",
+    "label": "Part 12",
+    "duration": 1859,
+    "views": 1
+   },
+   {
+    "id": "kCbwLFBPDn4",
+    "title": "Ghost of Tsushima – Part 13 | Full Game Playthrough | 4K 60FPS No Commentary",
+    "label": "Part 13",
+    "duration": 2235,
+    "views": 4
+   },
+   {
+    "id": "4n1juFmktAg",
+    "title": "Ghost of Tsushima – Part 14 | Full Game Playthrough | 4K 60FPS No Commentary",
+    "label": "Part 14",
+    "duration": 2642,
+    "views": 5
+   },
+   {
+    "id": "FTJELgcH4X4",
+    "title": "Ghost of Tsushima – Ending | Full Game Playthrough | 4K 60FPS No Commentary",
+    "label": "Ending",
+    "duration": 4514,
+    "views": 25
+   }
+  ]
+ },
+ {
   "name": "Tom Clancy’s The Division 2: Echoes of Central Park",
   "playlist": "PLeeqk0GIxSU8",
   "videos": [
@@ -1078,14 +1189,14 @@ window.GAMES = [
     "title": "Hellraiser Revival – Part 7 | Full Game Playthrough | 4K 60FPS No Commentary",
     "label": "Part 7",
     "duration": 2069,
-    "views": 975
+    "views": 980
    },
    {
     "id": "uSbdT_gBdAY",
     "title": "Hellraiser Revival – Part 8 | Full Game Playthrough | 4K 60FPS No Commentary",
     "label": "Part 8",
     "duration": 1891,
-    "views": 940
+    "views": 944
    },
    {
     "id": "THxhhkJ-lD4",
@@ -1106,7 +1217,7 @@ window.GAMES = [
     "title": "Hellraiser Revival – Part 11 | Full Game Playthrough | 4K 60FPS No Commentary",
     "label": "Part 11",
     "duration": 1953,
-    "views": 965
+    "views": 966
    },
    {
     "id": "Fum2NRSwyhA",
@@ -1126,7 +1237,7 @@ window.GAMES = [
     "title": "007 First Light – Part 1 | Full Game Playthrough | 4K 60FPS No Commentary",
     "label": "Part 1",
     "duration": 2342,
-    "views": 827
+    "views": 854
    },
    {
     "id": "K7pXGWRJEpk",
@@ -1584,7 +1695,7 @@ window.GAMES = [
     "title": "Onimusha: Way of the Sword – Part 1 | Full Game Playthrough | 4K 60FPS No Commentary",
     "label": "Part 1",
     "duration": 3847,
-    "views": 3700
+    "views": 3800
    },
    {
     "id": "3guId2QKaWs",
@@ -1955,117 +2066,6 @@ window.GAMES = [
     "views": 15
    }
   ]
- },
- {
-  "name": "Ghost of Tsushima",
-  "playlist": null,
-  "videos": [
-   {
-    "id": "LNpKj53891I",
-    "title": "Ghost of Tsushima – Part 1 | Full Game Playthrough | 4K 60FPS No Commentary",
-    "label": "Part 1",
-    "duration": 2449,
-    "views": 5
-   },
-   {
-    "id": "rjvkONIg32g",
-    "title": "Ghost of Tsushima – Part 2 | Full Game Playthrough | 4K 60FPS No Commentary",
-    "label": "Part 2",
-    "duration": 2715,
-    "views": 3
-   },
-   {
-    "id": "KDiV4V7dVps",
-    "title": "Ghost of Tsushima – Part 3 | Full Game Playthrough | 4K 60FPS No Commentary",
-    "label": "Part 3",
-    "duration": 2392,
-    "views": 4
-   },
-   {
-    "id": "kL81vOL8Q1A",
-    "title": "Ghost of Tsushima – Part 4 | Full Game Playthrough | 4K 60FPS No Commentary",
-    "label": "Part 4",
-    "duration": 2401,
-    "views": 1
-   },
-   {
-    "id": "ur5-eXB-2aE",
-    "title": "Ghost of Tsushima – Part 5 | Full Game Playthrough | 4K 60FPS No Commentary",
-    "label": "Part 5",
-    "duration": 2319,
-    "views": 2
-   },
-   {
-    "id": "0LXOh3zWX18",
-    "title": "Ghost of Tsushima – Part 6 | Full Game Playthrough | 4K 60FPS No Commentary",
-    "label": "Part 6",
-    "duration": 2383,
-    "views": 2
-   },
-   {
-    "id": "v69pwFkI_lM",
-    "title": "Ghost of Tsushima – Part 7 | Full Game Playthrough | 4K 60FPS No Commentary",
-    "label": "Part 7",
-    "duration": 2169,
-    "views": 5
-   },
-   {
-    "id": "8ODHLQMglbo",
-    "title": "Ghost of Tsushima – Part 8 | Full Game Playthrough | 4K 60FPS No Commentary",
-    "label": "Part 8",
-    "duration": 2087,
-    "views": 3
-   },
-   {
-    "id": "vKJ5n7UnFsk",
-    "title": "Ghost of Tsushima – Part 9 | Full Game Playthrough | 4K 60FPS No Commentary",
-    "label": "Part 9",
-    "duration": 2267,
-    "views": 0
-   },
-   {
-    "id": "Z7-ThAkkWSk",
-    "title": "Ghost of Tsushima – Part 10 | Full Game Playthrough | 4K 60FPS No Commentary",
-    "label": "Part 10",
-    "duration": 2942,
-    "views": 2
-   },
-   {
-    "id": "FE7hjO0NBK0",
-    "title": "Ghost of Tsushima – Part 11 | Full Game Playthrough | 4K 60FPS No Commentary",
-    "label": "Part 11",
-    "duration": 1892,
-    "views": 1
-   },
-   {
-    "id": "xtkVkjBRVYE",
-    "title": "Ghost of Tsushima – Part 12 | Full Game Playthrough | 4K 60FPS No Commentary",
-    "label": "Part 12",
-    "duration": 1859,
-    "views": 1
-   },
-   {
-    "id": "kCbwLFBPDn4",
-    "title": "Ghost of Tsushima – Part 13 | Full Game Playthrough | 4K 60FPS No Commentary",
-    "label": "Part 13",
-    "duration": 2235,
-    "views": 4
-   },
-   {
-    "id": "4n1juFmktAg",
-    "title": "Ghost of Tsushima – Part 14 | Full Game Playthrough | 4K 60FPS No Commentary",
-    "label": "Part 14",
-    "duration": 2642,
-    "views": 5
-   },
-   {
-    "id": "FTJELgcH4X4",
-    "title": "Ghost of Tsushima – Ending | Full Game Playthrough | 4K 60FPS No Commentary",
-    "label": "Ending",
-    "duration": 4514,
-    "views": 25
-   }
-  ]
  }
 ];
 window.POPULAR = [
@@ -2085,7 +2085,7 @@ window.POPULAR = [
   "label": "Part 1",
   "playlist": "PLceJ66RPfl-I",
   "duration": 3847,
-  "views": 3700
+  "views": 3800
  },
  {
   "id": "Fum2NRSwyhA",
@@ -2175,7 +2175,7 @@ window.POPULAR = [
   "label": "Part 7",
   "playlist": "PLdmue3FFd1DM",
   "duration": 2069,
-  "views": 975
+  "views": 980
  }
 ];
 window.SHORTS = [

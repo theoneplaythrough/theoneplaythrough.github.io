@@ -69,6 +69,8 @@ def main():
     uploads = ytdlp(f"{CHANNEL}/videos")["entries"]
     if EXTRA_GAMES:
         for name, prefix in EXTRA_GAMES:
+            if any(g["name"].lower() == name.lower() for g in games):
+                continue  # has its own playlist now
             vids = [e for e in uploads if clean(e.get("title") or "").lower()
                     .startswith(prefix.lower())]
             vids.reverse()  # /videos is newest first -> Part 1 first
