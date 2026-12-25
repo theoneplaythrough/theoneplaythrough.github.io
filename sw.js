@@ -1,8 +1,8 @@
 // Service worker for the TheOnePlayThrough web app.
 // Pages, data, CSS and JS: network first (always fresh), cached copy when offline.
 // Icons/images: cached, refreshed in the background. YouTube and other sites are never cached.
-const CACHE = "top-v6";
-const CORE = ["./", "index.html", "site.css", "app.js", "data/games.js", "data/details.js", "data/poll.js",
+const CACHE = "top-v7";
+const CORE = ["./", "index.html", "site.css?v=2", "app.js", "data/games.js", "data/details.js", "data/poll.js",
   "contact.html", "faq.html", "app.html", "logo.jpg?v=2", "icons/icon-192.png?v=2", "offline.html"];
 
 self.addEventListener("install", (e) => {
